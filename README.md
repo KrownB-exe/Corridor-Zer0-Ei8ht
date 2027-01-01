@@ -1,4 +1,4 @@
-# Corridor_Zer0_Ei8ht
+# Corridor Zer0 Ei8ht
 
 A small 2D memorising game inspired by the Japanese indie game **[EXIT 8](https://store.steampowered.com/app/2653790/The_Exit_8/)** by KOTAKE CREATE.
 
