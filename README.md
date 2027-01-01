@@ -1,6 +1,6 @@
 # Corridor_Zer0_Ei8ht
 
-A small anomaly-detection game inspired by the Japanese indie game **[EXIT 8](https://store.steampowered.com/app/2653790/The_Exit_8/)** by KOTAKE CREATE.
+A small 2D memorising game inspired by the Japanese indie game **[EXIT 8](https://store.steampowered.com/app/2653790/The_Exit_8/)** by KOTAKE CREATE.
 
 ## About
 
@@ -30,7 +30,7 @@ Install Pillow first:
 pip install Pillow
 ```
 
-And Download all pictires from the Repo
+And Download all [pictires from the Repo](https://github.com/KrownB-exe/Corridor-Zer0-Ei8ht/tree/main/immages)
 
 **Option 2 – Executable**
 
