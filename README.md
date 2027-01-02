@@ -30,7 +30,9 @@ Install Pillow first:
 pip install Pillow
 ```
 
-And Download all [pictires from the Repo](https://github.com/KrownB-exe/Corridor-Zer0-Ei8ht/tree/main/immages)
+And Download all [Immages from the Repo](https://github.com/KrownB-exe/Corridor-Zer0-Ei8ht/tree/main/immages)
+
+It is also recommended to download the [Lower Resolution](https://www.dafont.com/lowerresolution.font) font (optional; if you don't, the font will automatically default to Arial).
 
 **Option 2 – Executable**
 
