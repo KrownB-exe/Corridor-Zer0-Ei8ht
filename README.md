@@ -40,7 +40,7 @@ It is also recommended to download the [Lower Resolution](https://www.dafont.com
 2. Download the latest `corridor_zer0_ei8ht.exe`.
 3. Run the executable.
 
-**Note:** The executable is available for Windows only.
+**Note:** The executable is available for Windows only. The game may load a bit before first opining, because of the heavy "Lower Resolution" font.
 
 ## Technologies
 
